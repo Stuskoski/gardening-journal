@@ -33,4 +33,4 @@ Weather data is fetched from Apple's WeatherKit service using your device locati
 
 ## Contact
 
-Questions about this privacy policy? Email [stuskoski@gmail.com](mailto:stuskoski@gmail.com).
+Questions about this privacy policy? Email [gardeningjournaldev@gmail.com](mailto:gardeningjournaldev@gmail.com).

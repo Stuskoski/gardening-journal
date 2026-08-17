@@ -9,7 +9,7 @@ A personal gardening tracker for iOS. Log your plantings, beds, and harvests —
 
 ## Support
 
-Have a question or found a bug? Email us at [stuskoski@gmail.com](mailto:stuskoski@gmail.com).
+Have a question or found a bug? Email us at [gardeningjournaldev@gmail.com](mailto:gardeningjournaldev@gmail.com).
 
 ## Privacy Policy
 
